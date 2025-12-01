@@ -1,0 +1,126 @@
+{
+  "auto": {
+    "capabilities": {
+      "generator": "full",
+      "userInputsRequired": false,
+      "checkpoints": []
+    },
+    "sampleResponse": {
+      "mode": "auto",
+      "pipeline": {
+        "status": "running",
+        "steps": [
+          {
+            "id": "design",
+            "status": "completed",
+            "aiGenerated": true,
+            "output": "Generated project architecture with React + TypeScript + Tailwind CSS"
+          },
+          {
+            "id": "build",
+            "status": "in_progress",
+            "aiGenerated": true,
+            "output": "Building components and services..."
+          },
+          {
+            "id": "test",
+            "status": "pending",
+            "aiGenerated": true,
+            "output": null
+          }
+        ]
+      },
+      "userInterventionRequired": false,
+      "estimatedCompletion": "2024-01-15T10:30:00Z"
+    }
+  },
+  "semiauto": {
+    "capabilities": {
+      "generator": "partial",
+      "userInputsRequired": true,
+      "checkpoints": ["design", "build", "test"]
+    },
+    "sampleResponse": {
+      "mode": "semiauto",
+      "pipeline": {
+        "status": "waiting_for_user",
+        "currentCheckpoint": "design",
+        "steps": [
+          {
+            "id": "design",
+            "status": "awaiting_approval",
+            "aiGenerated": true,
+            "output": "Generated project architecture with React + TypeScript + Tailwind CSS",
+            "editable": true,
+            "userCanEdit": true
+          },
+          {
+            "id": "build",
+            "status": "pending",
+            "aiGenerated": false,
+            "output": null,
+            "editable": false,
+            "userCanEdit": false
+          },
+          {
+            "id": "test",
+            "status": "pending",
+            "aiGenerated": false,
+            "output": null,
+            "editable": false,
+            "userCanEdit": false
+          }
+        ]
+      },
+      "userInterventionRequired": true,
+      "waitingAtCheckpoint": "design"
+    }
+  },
+  "manual": {
+    "capabilities": {
+      "generator": "none",
+      "userInputsRequired": true,
+      "checkpoints": ["all"]
+    },
+    "sampleResponse": {
+      "mode": "manual",
+      "pipeline": {
+        "status": "user_controlled",
+        "steps": [
+          {
+            "id": "design",
+            "status": "user_input",
+            "aiGenerated": false,
+            "output": null,
+            "userProvided": true
+          },
+          {
+            "id": "build",
+            "status": "user_input",
+            "aiGenerated": false,
+            "output": null,
+            "userProvided": true
+          },
+          {
+            "id": "test",
+            "status": "user_input",
+            "aiGenerated": false,
+            "output": null,
+            "userProvided": true
+          }
+        ]
+      },
+      "userInterventionRequired": true,
+      "aiSupportAvailable": true,
+      "aiHelpContext": {
+        "currentStep": "design",
+        "suggestions": [
+          "Consider using React 18+ for better performance",
+          "TypeScript provides type safety for your components",
+          "Tailwind CSS enables rapid UI development"
+        ]
+      }
+    }
+  }
+}
+

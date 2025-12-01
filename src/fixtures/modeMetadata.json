@@ -1,0 +1,51 @@
+{
+  "auto": {
+    "label": "Fully Auto",
+    "description": "AI handles everything end-to-end with no manual steps required.",
+    "icon": "Sparkles",
+    "color": "blue",
+    "recommendedFor": [
+      "Quick prototyping",
+      "Standard project templates",
+      "Users who want full automation"
+    ],
+    "useCases": [
+      "Generate a complete React app from a prompt",
+      "Create a standard CRUD application",
+      "Set up a boilerplate project"
+    ]
+  },
+  "semiauto": {
+    "label": "Semi Auto",
+    "description": "User and AI collaborate with editable checkpoints for intervention.",
+    "icon": "Handshake",
+    "color": "purple",
+    "recommendedFor": [
+      "Projects requiring customization",
+      "Teams that need review points",
+      "Learning and understanding the process"
+    ],
+    "useCases": [
+      "Generate a project but customize specific components",
+      "Review AI decisions before proceeding",
+      "Learn how AI structures projects"
+    ]
+  },
+  "manual": {
+    "label": "Manual",
+    "description": "User does all steps with AI available as optional support.",
+    "icon": "Settings",
+    "color": "amber",
+    "recommendedFor": [
+      "Experienced developers",
+      "Custom or complex projects",
+      "Full control requirements"
+    ],
+    "useCases": [
+      "Build a project from scratch with AI suggestions",
+      "Custom architecture decisions",
+      "Educational purposes"
+    ]
+  }
+}
+
